@@ -7,3 +7,4 @@ This is the discrete neural nets wiki. On this page we'll keep track of tasks we
 * Add a description to the readme. (Charlotte)
 * Remove the path variable setting on all the test scripts. (Charlotte)
 * Describe in the readme how to point the test scripts to the src folder for imports. (Charlotte)
+* Test higher-arity classification. (TJ)
