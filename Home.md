@@ -8,3 +8,4 @@ This is the discrete neural nets wiki. On this page we'll keep track of tasks we
 * Remove the path variable setting on all the test scripts. (Charlotte)
 * Describe in the readme how to point the test scripts to the src folder for imports. (Charlotte)
 * Test higher-arity classification. (TJ)
+* Clean up `dominion.py`. Make scripts in the `tests` folder which test the dominion polymorphisms.
