@@ -1,4 +1,4 @@
-This is the discrete neural nets wiki. On this page we'll keep track of tasks we'd like to perform.
+This is the discrete neural nets wiki. On this page we'll keep track of tasks we'd like to perform. Put your name next to something in parenthesis if you'd like to do it. (And talk to us about it of course.)
 
 * Change `__getitem__` to `__call__` in Operation class.
 * Make a Relation class which is sparse to replace the binary images.
