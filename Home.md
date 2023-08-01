@@ -2,7 +2,7 @@ This is the discrete neural nets wiki. On this page we'll keep track of tasks we
 
 * Change `__getitem__` to `__call__` in Operation class. (Still one issue with `test_binary_image_train_endomorphisms.py`.) (Charlotte)
 * Make a Relation class which is sparse to replace the binary images. (Lily, Kevin)
-* Improve the feed forward algorithm so that it keeps a memoized copy of the feed forward values for each training pair.
+* Improve the feed forward algorithm so that it keeps a memoized copy of the feed forward values for each training pair. (Kevin)
 * Add a description to the readme. (Charlotte)
 * Test higher-arity classification. (TJ)
 * Clean up `dominion.py`. Make scripts in the `tests` folder which test the dominion polymorphisms. (Hussein)
