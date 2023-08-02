@@ -10,7 +10,7 @@ This is the discrete neural nets wiki. On this page we'll keep track of tasks we
 - [x] Describe in the readme how to point the test scripts to the src folder for imports. (Charlotte)
 - [ ] Test higher-arity classification. (TJ, Karam)
 - [ ] Clean up `dominion.py`. Make scripts in the `tests` folder which test the dominion polymorphisms. (Hussein)
-- [ ] Implement hyperoctahedral automorphisms for higher arity relations. (Lily, Kevin)
+- [x] Implement hyperoctahedral automorphisms for higher arity relations. (Lily, Kevin)
 - [ ] Implement other higher arity versions of Hamming graph polymorphisms. (Lily, Kevin)
 - [x] Make the wiki a history of what we've done with check boxes. (Charlotte)
 - [ ] Make file storage and access faster for dominion polymorphisms.
