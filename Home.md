@@ -16,3 +16,4 @@ This is the discrete neural nets wiki. On this page we'll keep track of tasks we
 - [x] Make the wiki a history of what we've done with check boxes. (Charlotte)
 - [ ] Make file storage and access faster for dominion polymorphisms.
 - [ ] Make `Relation`s immutable so that they can be hashable or make two versions of `Relation`, one which is immutable and one which is not.
+- [ ] Remove `.DS_Store` and add this to the `.gitignore`.
