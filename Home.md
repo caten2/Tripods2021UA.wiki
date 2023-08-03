@@ -12,7 +12,7 @@ This is the discrete neural nets wiki. On this page we'll keep track of tasks we
 - [ ] Clean up `dominion.py`. Make scripts in the `tests` folder which test the dominion polymorphisms. (Hussein)
 - [x] Implement hyperoctahedral automorphisms for higher arity relations. (Lily, Kevin)
 - [x] Implement other higher arity versions of Hamming graph polymorphisms. (Lily, Kevin)
-- [ ] Test higher arity polymorphisms. Make examples. (Lily, Kevin)
+- [x] Test higher arity polymorphisms. Make examples. (Lily, Kevin)
 - [x] Make the wiki a history of what we've done with check boxes. (Charlotte)
 - [ ] Make file storage and access faster for dominion polymorphisms.
 - [ ] Make `Relation`s immutable so that they can be hashable or make two versions of `Relation`, one which is immutable and one which is not. (use dataclass decorator) (Kevin, Charlotte)
