@@ -15,5 +15,5 @@ This is the discrete neural nets wiki. On this page we'll keep track of tasks we
 - [ ] Test higher arity polymorphisms. Make examples. (Lily, Kevin)
 - [x] Make the wiki a history of what we've done with check boxes. (Charlotte)
 - [ ] Make file storage and access faster for dominion polymorphisms.
-- [ ] Make `Relation`s immutable so that they can be hashable or make two versions of `Relation`, one which is immutable and one which is not.
+- [ ] Make `Relation`s immutable so that they can be hashable or make two versions of `Relation`, one which is immutable and one which is not. (Kevin)
 - [x] Remove `.DS_Store` and add this to the `.gitignore`. (Charlotte)
